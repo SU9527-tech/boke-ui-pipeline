@@ -1,0 +1,41 @@
+/* css/style.css - 主样式 */
+#layer-tree details {
+    margin-left: 0;
+}
+#layer-tree summary {
+    cursor: pointer;
+    padding: 2px 0;
+}
+#layer-tree .layer-item {
+    padding: 2px 0 2px 12px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+#layer-tree .layer-item:hover {
+    background: rgba(59, 130, 246, 0.2);
+}
+#layer-tree .layer-item.selected {
+    background: rgba(59, 130, 246, 0.4);
+}
+.component-tag {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 11px;
+    margin-left: 6px;
+}
+.tag-button { background: #2563eb; color: white; }
+.tag_image  { background: #059669; color: white; }
+.tag_text    { background: #7c3aed; color: white; }
+.tag_input  { background: #d97706; color: white; }
+.tag_list   { background: #db2777; color: white; }
+.tag_slider { background: #0891b2; color: white; }
+.tag_toggle { background: #65a30d; color: white; }
+.tag_panel  { background: #4b5563; color: white; }
+.tag_unknown { background: #6b7280; color: white; }
+
+#code-preview {
+    white-space: pre-wrap;
+    word-break: break-all;
+    font-family: 'Consolas', 'Monaco', monospace;
+}
